@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Latihan UAS - Manajemen EKMA411603</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Latihan UAS - Manajemen (EKMA411603)</h1>
+      <p class="subtitle">Web interaktif untuk latihan soal — kerjakan, dapatkan feedback langsung, dan cek jawabanmu.</p>
+    </header>
+
+    <main id="quiz-area">
+      <div id="controls" class="card">
+        <div class="row">
+          <button id="startBtn" class="btn">Mulai Quiz</button>
+          <button id="resetBtn" class="btn ghost">Reset</button>
+          <div class="spacer"></div>
+          <div class="timer">Waktu: <span id="timer">--:--</span></div>
+        </div>
+      </div>
+
+      <div id="questionCard" class="card hidden">
+        <div id="progress">Soal <span id="qIndex">1</span> / <span id="qTotal">1</span></div>
+        <h2 id="questionText">Pertanyaan muncul di sini</h2>
+
+        <div id="choices" class="choices"></div>
+
+        <div class="row">
+          <button id="prevBtn" class="btn ghost">Sebelumnya</button>
+          <button id="nextBtn" class="btn">Selanjutnya</button>
+          <div class="spacer"></div>
+          <button id="submitBtn" class="btn primary">Selesai & Nilai</button>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+      </div>
+
+      <div id="resultCard" class="card hidden">
+        <h2>Hasil Kamu</h2>
+        <p id="scoreText"></p>
+        <div id="reviewList"></div>
+        <div class="row">
+          <button id="retryBtn" class="btn">Ulangi</button>
+          <a id="downloadCSV" class="btn ghost" href="#" download="hasil_quiz.csv">Unduh Hasil (CSV)</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <small>Template latihan soal untuk UAS Universitas Terbuka — Manajemen EKMA411603</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
